@@ -1,0 +1,4 @@
+https://www.goodreads.com/book/show/1772910/reviews?reviewFilters={%22workId%22:%22kca://work/amzn1.gr.work.v1.aJ1sd-FxFD56xGgr8THf1g%22,%22after%22:%22MTMxMjgsMTM3NzE5MzY0NDAwMA%22}
+https://www.goodreads.com/book/show/49455/reviews?reviewFilters={%22workId%22:%22kca://work/amzn1.gr.work.v1.rXfFT8du2xMuqlu8RMrm8Q%22,%22after%22:%22MTI4MzgsMTM4MzkyODA2NzAwMA%22}
+https://www.goodreads.com/book/show/860566/reviews?reviewFilters={%22workId%22:%22kca://work/amzn1.gr.work.v1.l0c7PMjBxnBYbeLz58VvWA%22,%22after%22:%22NDA0LDE1NTU0MzQ0MjA2MDA%22}
+https://www.goodreads.com/book/show/1017040.Only_One_Year?ref=nav_sb_ss_1_13
